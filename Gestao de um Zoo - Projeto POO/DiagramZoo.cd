@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Gestao_de_um_ZOO___Projeto_POO.Models.Animal" Collapsed="true">
+    <Position X="3.25" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQKAGFACgFhAAABiAAAAIgIACAACAAgCUAAAAgEAAAA=</HashCode>
+      <FileName>Models\Animal.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Gestao_de_um_ZOO___Projeto_POO.Models.Bilhete" Collapsed="true">
+    <Position X="7.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAgAAAAIAAgABAAMAKQABAAAAAAAgAAAACAAAAAA=</HashCode>
+      <FileName>Models\Bilhete.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Gestao_de_um_ZOO___Projeto_POO.Models.Calendario" Collapsed="true">
+    <Position X="4" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAABAACAAAAAAAAAAIAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Calendario.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Gestao_de_um_ZOO___Projeto_POO.Models.Espetaculo" Collapsed="true">
+    <Position X="9.5" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAgAAAAIAAAAAAAABBAAAAQQAQAAAAEAAAAAAA=</HashCode>
+      <FileName>Models\Espetaculo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Gestao_de_um_ZOO___Projeto_POO.Models.Evento" Collapsed="true">
+    <Position X="7.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAAAAAAAAgAAAAIAAAAAAAAABAABAAQAAQAAECAAA=</HashCode>
+      <FileName>Models\Evento.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Gestao_de_um_ZOO___Projeto_POO.Models.Funcionario" Collapsed="true">
+    <Position X="1.75" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QQAAAQAAAAEAAAAAAAAAAAAAAAAAAAABAAAABUEAAAQ=</HashCode>
+      <FileName>Models\Funcionario.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Gestao_de_um_ZOO___Projeto_POO.Models.Habitat" Collapsed="true">
+    <Position X="1" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABAAAAAUAgAARAIAAAABQAAAAUAAAIAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Habitat.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Gestao_de_um_ZOO___Projeto_POO.Models.Tarefa" Collapsed="true">
+    <Position X="7.25" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEA=</HashCode>
+      <FileName>Models\Tarefa.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Gestao_de_um_ZOO___Projeto_POO.Models.Tratador" Collapsed="true">
+    <Position X="3" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAIAAAACAAIAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAA=</HashCode>
+      <FileName>Models\Tratador.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Gestao_de_um_ZOO___Projeto_POO.Models.Veterinario" Collapsed="true">
+    <Position X="0.5" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAEAAAABQAIAAEAAAAAAAAAAAAAAAAAEAAAAAAAAAA=</HashCode>
+      <FileName>Models\Veterinario.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Gestao_de_um_ZOO___Projeto_POO.Models.Visitante" Collapsed="true">
+    <Position X="6.25" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QQAIFAAACBQAAAAAAIAAAAAAAAAAAAAAAAAAAEEAAAA=</HashCode>
+      <FileName>Models\Visitante.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
